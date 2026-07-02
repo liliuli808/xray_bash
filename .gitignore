@@ -1,0 +1,7 @@
+# Windows alternate data streams
+*.Zone.Identifier
+
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
